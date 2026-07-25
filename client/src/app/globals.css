@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --coral: #ff6b6b;
+  --coral-light: #ff8e8e;
+  --green: #00c853;
+  --green-dark: #009624;
+  --cohere-bg: #f8f9fa;
+  --cohere-card: #ffffff;
+  --cohere-border: #e0e0e0;
+  --cohere-text: #1a1a2e;
+  --cohere-text-muted: #6b7280;
+  --cohere-accent: #ff6b6b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--cohere-bg);
+  color: var(--cohere-text);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
