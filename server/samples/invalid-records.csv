@@ -1,0 +1,5 @@
+name,email,phone,city,status,date
+No Email No Phone,,,Mumbai,new,2026-06-15
+Bad Status,bad@email.com,1234567890,Pune,unknown_status,2026-06-14
+Bad Date,date@email.com,9876543210,Delhi,new,not-a-date
+Good Record,good@email.com,5555555555,Bangalore,contacted,2026-06-13

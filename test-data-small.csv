@@ -1,0 +1,4 @@
+name,phone,email,city,state,zip,property,sub_type,budget,source,notes
+John Smith,9876543210,john.smith@email.com,Bangalore,Karnataka,560001,Apartment,2BHK,7500000-10000000,Website,Looking for ready-to-move
+Priya Sharma,8765432109,priya.sharma@email.com,Mumbai,Maharashtra,400001,Villa,3BHK,15000000-25000000,Referral,Prefer gated community
+Amit Patel,7654321098,amit.p@email.com,Hyderabad,Telangana,500033,Penthouse,4BHK,30000000-50000000,Website,Top floor with terrace

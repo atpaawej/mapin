@@ -1,0 +1,11 @@
+name,phone,email,address,city,state,zip,property,sub_type,budget,source,notes
+John Smith,9876543210,john.smith@email.com,123 MG Road,Bangalore,Karnataka,560001,Apartment,2BHK,7500000-10000000,Website,Looking for ready-to-move
+Priya Sharma,8765432109,priya.sharma@email.com,456 Park Street,Mumbai,Maharashtra,400001,Villa,3BHK,15000000-25000000,Referral,Prefer gated community
+Amit Patel,7654321098,amit.p@email.com,789 Jubilee Hills,Hyderabad,Telangana,500033,Penthouse,4BHK,30000000-50000000,Website,Top floor with terrace
+Sneha Reddy,6543210987,sneha.r@email.com,321 Koramangala,Bangalore,Karnataka,560034,Apartment,1BHK,4000000-6000000,Facebook,First time buyer
+Rajesh Kumar,5432109876,rajesh.k@email.com,654 Connaught Place,New Delhi,Delhi,110001,Commercial,Office Space,50000000-100000000,LinkedIn,Need 2000 sq ft
+Ananya Gupta,9321109876,ananya.g@email.com,987 Anna Nagar,Chennai,Tamil Nadu,600040,Villa,4BHK,20000000-35000000,Referral,Immediate possession
+Vikram Singh,8210098765,vikram.s@email.com,147 BTM Layout,Bangalore,Karnataka,560076,Apartment,3BHK,8000000-12000000,Website,East facing preferred
+Meera Joshi,7109987654,meera.j@email.com,258 Koregaon Park,Pune,Maharashtra,411001,Penthouse,3BHK,20000000-30000000,Agent,Ready to close this month
+Arun Nair,6099876543,arun.n@email.com,369 Saket,New Delhi,Delhi,110017,Apartment,2BHK,9000000-13000000,Website,Near metro station
+Kavita Desai,5089765432,kavita.d@email.com,159 Whitefield,Bangalore,Karnataka,560066,Villa,3BHK,12000000-18000000,Facebook,Need good school nearby
